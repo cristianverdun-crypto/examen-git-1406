@@ -1,0 +1,25 @@
+* 289a1f3 terminar merge
+* e81cd8d Update contact email address in contacto.html
+| * 72f7956 Conflicto con Github
+| *   a0a1799 Merge branch 'main' of https://github.com/cristianverdun-crypto/examen-git-1406
+| |\  
+| |/  
+|/|   
+* | ee054ab Update contact email address in contacto.html
+* | 9b8b0ea Update contact email address in contacto.html
+| * 2cde160 Conflicto con github
+|/  
+*   a7002cf Resolver el conflicto del eslogan
+|\  
+| * 5c1170e Cambio de texto rama eslogan
+* | 4345e03 Cambio de texto rama main
+|/  
+* 270d3df Cerrar issue automaticamente
+*   b63b69c Merge pull request #1 from cristianverdun-crypto/novedades
+|\  
+| * 4635f4b Añadir la proxima ruta
+|/  
+* 2cceeb3 Ignorar los temporales
+* 82e1ca8 Añadir la web del club 1406
+* 0b97467 Revise README with project information and links
+* 8843fc5 Initial commit
